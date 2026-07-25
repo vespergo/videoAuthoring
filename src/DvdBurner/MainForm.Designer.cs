@@ -88,7 +88,7 @@ partial class MainForm
 
         cboAspect.DropDownStyle = ComboBoxStyle.DropDownList;
         cboAspect.Items.AddRange(new object[] { "4:3", "16:9" });
-        cboAspect.SelectedIndex = 0;
+        cboAspect.SelectedIndex = 1;
         cboAspect.Width         = 80;
         cboAspect.Location      = new Point(90, 51);
 
